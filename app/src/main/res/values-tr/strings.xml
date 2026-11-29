@@ -17,14 +17,14 @@
     <string name="check_pre_releases_label">Ön sürümleri kontrol et</string>
     <string name="check_pre_releases_desc">Kararsız olabilir</string>
     <string name="label_default_tab">Varsayılan sekme</string>
-    <string name="label_toolbar">Customize toolbar</string>
+    <string name="label_toolbar">Araç çubuğunu özelleştir</string>
     <string name="toolbar_section_hidden">Hidden from toolbar</string>
     <string name="toolbar_hidden_hint">Drag items here to remove them from the toolbar. They will show up in the Essentials tab.</string>
-    <string name="toolbar_show_tab_names">Show tab names</string>
-    <string name="toolbar_show_tab_names_unavailable">Tab names can only be shown when the toolbar has up to %1$d items. Hide some tabs to make room for their names.</string>
+    <string name="toolbar_show_tab_names">Sekme isimlerini göster</string>
+    <string name="toolbar_show_tab_names_unavailable">Sekme isimleri yalnızca araç çubuğunda en fazla %1$d öğe olduğunda gösterilebilir. İsimlerin görünmesi için bazı sekmeleri gizleyin.</string>
     <string name="action_customize">Customize</string>
     <string name="header_greeting_name">Hello %1$s!</string>
-    <string name="label_your_name">Your name</string>
+    <string name="label_your_name">İsmin</string>
     <string name="modes_none_active">Hiçbiri aktif değil</string>
     <string name="tab_modes">Modlar</string>
     <string name="modes_active_count">%1$d aktif</string>
@@ -1488,7 +1488,7 @@ Bazı ayarların değişikliklerin yansıması için gelişmiş izinler veya bel
     <string name="live_wallpaper_clock_width">Width</string>
     <string name="live_wallpaper_clock_round">Roundness</string>
     <string name="label_none">None</string>
-    <string name="wallpaper_album_art_link">Album art on wallpaper</string>
+    <string name="wallpaper_album_art_link">Duvar kağıdı üstüne albüm resmi</string>
     <string name="perm_notif_listener_desc_album_art">Requires notification listener access to read the music that is playing and show its album art.</string>
     <string name="live_wallpaper_video_title">Video</string>
     <string name="btn_apply">Uygula</string>
@@ -1772,7 +1772,7 @@ Devam et düğmesi birkaç saniyeliğine devre dışı kalır; böylece karar ve
     <string name="feat_aod_wallpaper_title">AOD\'de duvar kağıdı</string>
     <string name="feat_aod_wallpaper_desc">Katman kullanarak</string>
     <string name="feat_aod_wallpaper_use_album_art">Albüm görselini kullan</string>
-    <string name="feat_aod_wallpaper_share_lock">Share with lock screen wallpaper</string>
+    <string name="feat_aod_wallpaper_share_lock">Kilit duvar kağıdıyla paylaş</string>
     <string name="feat_aod_wallpaper_use_daily_live">Use today\'s wallpaper</string>
     <string name="island_title">Ada</string>
     <string name="island_desc">Dinamik ada</string>
@@ -1958,10 +1958,10 @@ Düğme yeniden eşleme bir ses seviyesi tuşu için uzun basma eylemi varsa, o 
     <string name="island_section_duration">Zamanlama</string>
     <string name="island_section_behavior">Davranış</string>
     <string name="island_section_interactions">Etkileşimler</string>
-    <string name="island_section_gestures">Gestures</string>
-    <string name="island_section_expanded">Expanded island</string>
-    <string name="island_section_landscape">Landscape</string>
-    <string name="island_section_experimental">Experimental</string>
+    <string name="island_section_gestures">Etkileşimler</string>
+    <string name="island_section_expanded">Genişletilmiş ada</string>
+    <string name="island_section_landscape">Manzara</string>
+    <string name="island_section_experimental">Deneysel</string>
     <string name="about_desc_screenshots">Galeriyi tek seferlik ekran görüntülerinden arındırır. Paylaşılan ekran görüntüleri, paylaşımdan hemen sonra veya biraz sonra silinebilir ve her yeni ekran görüntüsü bildirimde görünmediği veya Fotoğraflar uygulamasında yıldızlanmadığı sürece birkaç gün sonra otomatik olarak silinebilir. Silinen ekran görüntüleri, Dosyalar veya Fotoğraflar uygulamasından 30 gün boyunca geri yüklenebilir.</string>
     <string name="screenshot_auto_clean_title">Ekran görüntülerini otomatik temizle</string>
     <string name="screenshot_auto_clean_note">Her yeni ekran görüntüsü için, kaydedilmesi gerektiğine dair sessiz bir bildirim gönderilir. Yıldızlanmış ekran görüntüleri her zaman saklanır.</string>
@@ -2164,10 +2164,10 @@ Bazı seçenekler Shizuku veya erişilebilirlik izni gerektirir ve sonuçlar cih
     <string name="island_rotation_mode_landscape">Only when landscape</string>
     <string name="island_provider_chip_title">Show as a chip</string>
     <string name="island_tap_to_open_expanded_title">Genişletilmiş haldeyken üstüne basarak aç</string>
-    <string name="island_statusbar_aware_width_title">Statusbar aware width</string>
+    <string name="island_statusbar_aware_width_title">Durum çubuğuna duyarlı genişlik</string>
     <string name="debug_ui_margin_overlay_title">Debug UI margin overlay</string>
     <string name="island_statusbar_ignore_notifications_title">Bildirimleri yoksay</string>
-    <string name="island_neural_expressive_title">Neural Expressive expanded animations</string>
+    <string name="island_neural_expressive_title">Neural Expressive genişletilmiş animasyonlar</string>
     <string name="island_neural_expressive_always_title">Always show on expansion</string>
     <string name="island_glow_intensity_title">Glow intensity</string>
     <string name="island_glow_size_title">Glow size</string>
@@ -2190,7 +2190,7 @@ Bazı seçenekler Shizuku veya erişilebilirlik izni gerektirir ve sonuçlar cih
     <string name="island_media_bubble_fill_art_title">Fill album art</string>
     <string name="island_transparency_title">Ada arkaplan opaklığı</string>
     <string name="island_transparency_intensity_title">Transparency intensity</string>
-    <string name="island_backdrop_blur_title">Backdrop blur</string>
+    <string name="island_backdrop_blur_title">Arka plan bulanıklığı</string>
     <string name="island_backdrop_blur_incompatible_chip">Device is reporting incompatible</string>
     <string name="island_backdrop_blur_unavailable_os">Backdrop blur needs Android 12 or newer. This device runs an older version, so the system can\'t blur what is behind the island.</string>
     <string name="island_backdrop_blur_unavailable_disabled">Your system currently has window blur turned off. This usually happens when Battery Saver is on, when \"Disable window blurs\" is enabled in Developer options, or when the device doesn\'t support it. This option unlocks automatically once window blur is back on.</string>
@@ -2348,8 +2348,8 @@ Bu izin için sadece şunlara ihtiyaç duyulmaktadır: </string>
     <string name="island_starlink_alert_mast">Mast not vertical</string>
     <string name="island_starlink_alert_ethernet">Slow ethernet</string>
     <string name="island_provider_pair_refused">This app doesn\'t trust this version of Essentials</string>
-    <string name="island_persistent_order_title">Persistent ordering</string>
-    <string name="island_persistent_order_info">This mode prioritizes the ordering of the island items rather than moving them around for best balance. This may lead to unexpected spacing.</string>
+    <string name="island_persistent_order_title">Devamlı sıralama</string>
+    <string name="island_persistent_order_info">Bu mod, en iyi sıralamayı sağlamak için ada öğelerini hareket ettirmek yerine, sıralamalarına öncelik verir. Bu durum beklenmedik boşluklara yol açabilir.</string>
     <string name="island_timeout_after_marquee_title">Yazı kaydırma bitene kadar bekle</string>
     <string name="island_calendar_icon_only_title">Icon only</string>
     <string name="config_share_row_title">Share my config</string>
@@ -2554,4 +2554,8 @@ Bu izin için sadece şunlara ihtiyaç duyulmaktadır: </string>
     <string name="perm_install_packages_desc">Uygulama ve gereksimleri otomatik yüklemek için gereklidir.</string>
     <string name="perm_storage_title">Bütün Dosyalara Erişim</string>
     <string name="perm_sensitive_notifications_title">Özel Bildirimleri Oku</string>
+    <string name="island_progressive_blur_title">İlerlemeli bulanıklık animasyonu</string>
+    <string name="island_always_bond_title">Her zaman çentikle birleş</string>
+    <string name="island_section_hiding">Saklama</string>
+    <string name="island_section_statusbar">İstatik bar</string>
 </resources>
